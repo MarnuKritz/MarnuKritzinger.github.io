@@ -2944,6 +2944,7 @@ main {
 }
 
 
+
 /* ==========================================
    NEW PROFESSIONAL HERO
 ========================================== */
@@ -3023,10 +3024,8 @@ main {
     display: flex;
     justify-content: space-between;
     align-items: center;
-
     margin-bottom: 14px;
     padding-bottom: 12px;
-
     border-bottom: 1px solid var(--border);
 
     color: var(--muted);
@@ -3039,12 +3038,18 @@ main {
     color: var(--accent);
 }
 
+
+/* IMAGE GRID */
+
 .hero-visual-grid {
     display: grid;
     grid-template-columns: 1fr 1fr;
     grid-template-rows: 205px 175px;
     gap: 12px;
 }
+
+
+/* SHARED IMAGE STYLING */
 
 .hero-image {
     position: relative;
@@ -3066,9 +3071,15 @@ main {
     border-color: var(--accent);
 }
 
+
+/* MAIN FEATURE IMAGE */
+
 .hero-image--main {
     grid-column: 1 / 3;
 }
+
+
+/* IMAGE DISPLAY */
 
 .hero-image img {
     display: block;
@@ -3089,7 +3100,8 @@ main {
     transform: scale(1.035);
 }
 
-/* Image captions */
+
+/* IMAGE CAPTIONS */
 
 .hero-image-caption {
     position: absolute;
@@ -3129,7 +3141,6 @@ main {
 .hero-skills {
     margin-top: 85px;
     padding-top: 35px;
-
     border-top: 1px solid var(--border);
 }
 
@@ -3184,7 +3195,6 @@ main {
 
 .hero-skill h3 {
     margin-bottom: 12px;
-
     color: var(--light-text);
     font-size: 0.95rem;
     line-height: 1.4;
@@ -3192,7 +3202,6 @@ main {
 
 .hero-skill p {
     margin-bottom: 0;
-
     color: var(--muted);
     font-size: 0.79rem;
     line-height: 1.8;
@@ -3289,3 +3298,15 @@ main {
     }
 
 }
+
+
+/* FULL-WIDTH PROJECT CONTENT BELOW IMAGES */
+
+.small-project-full-width {
+    grid-column: 1 / -1;
+    width: 100%;
+    min-width: 0;
+    margin-top: 10px;
+}
+
+
