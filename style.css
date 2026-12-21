@@ -2942,3 +2942,350 @@ main {
     height: auto;
     box-sizing: border-box;
 }
+
+
+/* ==========================================
+   NEW PROFESSIONAL HERO
+========================================== */
+
+.hero {
+    display: block;
+    min-height: auto;
+    padding-top: 75px;
+    padding-bottom: 85px;
+}
+
+
+/* MAIN TWO-COLUMN LAYOUT */
+
+.hero-main {
+    display: grid;
+    grid-template-columns: 1fr 0.95fr;
+    align-items: center;
+    gap: clamp(35px, 5vw, 65px);
+}
+
+
+/* LEFT INTRODUCTION */
+
+.hero-content {
+    max-width: 600px;
+}
+
+.hero h1 {
+    margin-bottom: 22px;
+    font-size: clamp(3rem, 5.2vw, 5rem);
+    line-height: 1.08;
+    letter-spacing: -0.055em;
+}
+
+.hero h1 span {
+    color: var(--accent);
+}
+
+.hero h2 {
+    font-size: clamp(1.1rem, 1.7vw, 1.35rem);
+    line-height: 1.5;
+    margin-bottom: 20px;
+    color: var(--muted);
+}
+
+.hero-description {
+    max-width: 520px;
+    font-size: 0.98rem;
+    line-height: 1.85;
+    margin-bottom: 24px;
+}
+
+.hero-actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+    margin-bottom: 22px;
+}
+
+.hero-socials {
+    justify-content: flex-start;
+    gap: 24px;
+    margin-top: 0;
+}
+
+
+/* ==========================================
+   PROJECT IMAGE SHOWCASE
+========================================== */
+
+.hero-visual {
+    min-width: 0;
+}
+
+.hero-visual-heading {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+    margin-bottom: 14px;
+    padding-bottom: 12px;
+
+    border-bottom: 1px solid var(--border);
+
+    color: var(--muted);
+    font-size: 0.7rem;
+    font-weight: 700;
+    letter-spacing: 0.12em;
+}
+
+.hero-visual-heading span:last-child {
+    color: var(--accent);
+}
+
+.hero-visual-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    grid-template-rows: 205px 175px;
+    gap: 12px;
+}
+
+.hero-image {
+    position: relative;
+    display: block;
+    min-width: 0;
+    overflow: hidden;
+
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: var(--radius);
+
+    transition:
+        transform var(--transition),
+        border-color var(--transition);
+}
+
+.hero-image:hover {
+    transform: translateY(-3px);
+    border-color: var(--accent);
+}
+
+.hero-image--main {
+    grid-column: 1 / 3;
+}
+
+.hero-image img {
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+
+    transition: transform 350ms ease;
+}
+
+.hero-image--uas img {
+    object-fit: cover;
+    object-position: center;
+    padding: 0;
+}
+
+.hero-image:hover img {
+    transform: scale(1.035);
+}
+
+/* Image captions */
+
+.hero-image-caption {
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+
+    display: flex;
+    flex-direction: column;
+    gap: 3px;
+
+    padding: 30px 14px 12px;
+
+    background: linear-gradient(
+        transparent,
+        rgba(17, 20, 19, 0.96)
+    );
+}
+
+.hero-image-caption span {
+    color: #E47B7B;
+    font-size: 0.63rem;
+    font-weight: 700;
+    letter-spacing: 0.12em;
+}
+
+.hero-image-caption strong {
+    color: var(--light-text);
+    font-size: 0.85rem;
+}
+
+
+/* ==========================================
+   TECHNICAL SKILLS STRIP
+========================================== */
+
+.hero-skills {
+    margin-top: 85px;
+    padding-top: 35px;
+
+    border-top: 1px solid var(--border);
+}
+
+.hero-skills-heading {
+    margin-bottom: 28px;
+}
+
+.hero-skills-heading .eyebrow {
+    margin-bottom: 8px;
+}
+
+.hero-skills-heading h2 {
+    margin: 0;
+    color: var(--light-text);
+    font-size: clamp(1.7rem, 3vw, 2.2rem);
+}
+
+.hero-skills-heading h2 span {
+    color: var(--accent);
+}
+
+.hero-skills-grid {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 16px;
+}
+
+.hero-skill {
+    min-width: 0;
+    padding: 20px;
+
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: var(--radius);
+
+    transition: border-color var(--transition);
+}
+
+.hero-skill:hover {
+    border-color: var(--accent);
+}
+
+.skill-number {
+    display: block;
+    margin-bottom: 15px;
+
+    color: var(--accent);
+    font-size: 0.8rem;
+    font-weight: 700;
+    letter-spacing: 0.1em;
+}
+
+.hero-skill h3 {
+    margin-bottom: 12px;
+
+    color: var(--light-text);
+    font-size: 0.95rem;
+    line-height: 1.4;
+}
+
+.hero-skill p {
+    margin-bottom: 0;
+
+    color: var(--muted);
+    font-size: 0.79rem;
+    line-height: 1.8;
+}
+
+
+/* ==========================================
+   RESPONSIVE HERO
+========================================== */
+
+@media (max-width: 950px) {
+
+    .hero-main {
+        grid-template-columns: 1fr 0.9fr;
+        gap: 30px;
+    }
+
+    .hero-visual-grid {
+        grid-template-rows: 175px 145px;
+    }
+
+    .hero-skills-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+}
+
+
+@media (max-width: 760px) {
+
+    .hero {
+        padding-top: 50px;
+        padding-bottom: 65px;
+    }
+
+    .hero-main {
+        grid-template-columns: 1fr;
+        gap: 42px;
+    }
+
+    .hero-content {
+        max-width: 100%;
+    }
+
+    .hero-visual {
+        width: 100%;
+    }
+
+    .hero-visual-grid {
+        grid-template-rows: 230px 175px;
+    }
+
+    .hero-skills {
+        margin-top: 65px;
+    }
+
+}
+
+
+@media (max-width: 480px) {
+
+    .hero h1 {
+        font-size: clamp(2.7rem, 11vw, 3.5rem);
+    }
+
+    .hero-visual-grid {
+        grid-template-rows: 190px 145px;
+        gap: 8px;
+    }
+
+    .hero-image-caption {
+        padding: 24px 9px 9px;
+    }
+
+    .hero-image-caption strong {
+        font-size: 0.72rem;
+    }
+
+    .hero-image-caption span {
+        font-size: 0.55rem;
+    }
+
+    .hero-skills-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .hero-skill {
+        padding: 18px;
+    }
+
+    .hero-actions .button {
+        padding: 11px 14px;
+        font-size: 0.82rem;
+    }
+
+}
